@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+
+
+
+.layoutt {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    border: solid black 1px;
+  }
+  
+  .abby {
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  
+  .HM {
+    display: flex;
+    gap: 50px;
+    font-size: 20px;
+  }
+  
+  
+  
+  .DivInput {
+    display: flex;
+  }
+  
+  .inputt {
+    width: 350px
+  }
+
+  .allDivContent {
+    display: flex;
+  
+  }
+  
+  .DivAvatar {
+    border: solid black 2px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px
+  }
+  
+  .DivAllDash {
+    margin-left: 100px;
+    margin-top: 100px;
+   
+  }
+  
+  .cardd {
+    background-color: rgb(255, 255, 255);
+    border: solid black 1px;
+    width: 700px
+  }
+
+  .card2{
+    background-color:rgba(255, 254, 254, 0)
+  }
+  
+  .avatarr{
+    size: 300px;
+  }
+  
